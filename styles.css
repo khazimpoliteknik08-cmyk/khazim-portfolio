@@ -69,6 +69,57 @@ nav a.active { border-bottom-color: var(--ink); }
   min-height: calc(100vh - 166px);
 }
 
+.games-page {
+  min-height: calc(100vh - 166px);
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 58px 24px 72px;
+}
+
+.games-heading {
+  max-width: 620px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.games-heading .kicker {
+  margin-bottom: 12px;
+  color: #64705d;
+}
+
+.games-heading h1 {
+  margin: 0;
+  font-size: clamp(42px, 7vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.07em;
+}
+
+.games-heading h1 span {
+  color: #788d55;
+}
+
+.games-heading > p:last-child {
+  margin: 18px 0 0;
+  color: #59645a;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.game-frame-wrap {
+  overflow: hidden;
+  border: 1px solid var(--ink);
+  border-radius: 12px;
+  background: #2f5d3a;
+  box-shadow: 12px 12px 0 var(--lime);
+}
+
+.game-frame {
+  display: block;
+  width: 100%;
+  height: 660px;
+  border: 0;
+}
+
 .profile-page {
   min-height: calc(100vh - 166px);
   max-width: 760px;
@@ -393,6 +444,9 @@ footer {
 
   .profile-page { padding: 48px 20px 60px; }
   .profile-details > div { grid-template-columns: 1fr; gap: 7px; padding: 14px 2px; }
+  .games-page { padding: 44px 20px 56px; }
+  .game-frame-wrap { border-radius: 8px; box-shadow: 6px 6px 0 var(--lime); }
+  .game-frame { height: min(660px, 150vw); }
 
   .intro {
     min-height: 520px;
