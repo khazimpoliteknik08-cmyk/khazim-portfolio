@@ -140,21 +140,13 @@ nav a.active { border-bottom-color: var(--ink); }
 .contact-icon svg {
   width: 25px;
   height: 25px;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  overflow: visible;
 }
 
 .instagram-icon { background: #a94a73; }
 .tiktok-icon { background: #202020; }
-.email-icon { background: #788d55; }
+.email-icon { background: #fff; }
 .whatsapp-icon { background: #37845b; }
-
-.contact-icon .icon-dot {
-  fill: currentColor;
-  stroke: none;
-}
 
 .contact-info {
   min-width: 0;
