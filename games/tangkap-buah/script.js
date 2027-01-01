@@ -13,7 +13,7 @@ const startBtn = document.getElementById("start-btn");
 // ===== 2. Tetapan game (cuba ubah nilai di sini) =====
 const MAX_LIVES = 3;
 const ITEM_SIZE = 60;
-const BASKET_SPEED = 760;     // piksel sesaat
+const BASKET_SPEED = 600;     // piksel sesaat
 const BOMB_CHANCE = 0.2;      // 0.2 = 20%
 const POINTS_PER_LEVEL = 100;
 
@@ -96,11 +96,11 @@ function spawnItems(seconds) {
     isBomb: isBomb,
     x: Math.random() * (canvas.width - ITEM_SIZE),
     y: -ITEM_SIZE,
-    speed: 190 + level * 35 + Math.random() * 60
+    speed: 130 + level * 25 + Math.random() * 50
   });
 
   // Makin tinggi tahap, makin kerap item jatuh
-  spawnTimer = Math.max(0.32, 0.9 - level * 0.08);
+  spawnTimer = Math.max(0.45, 1.2 - level * 0.1);
 }
 
 function moveItems(seconds) {
