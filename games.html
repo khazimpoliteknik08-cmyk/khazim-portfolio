@@ -26,15 +26,41 @@
         <h1>Tangkap Buah<span>.</span></h1>
         <p>Tangkap buah-buahan dengan bakul. Elakkan bom dan cuba dapatkan skor tertinggi!</p>
       </header>
-      <section class="game-frame-wrap" aria-label="Tangkap Buah game">
+      <div class="game-actions">
+        <button class="fullscreen-btn" id="game-fullscreen" type="button" aria-pressed="false" hidden>
+          Play fullscreen
+        </button>
+      </div>
+      <section class="game-frame-wrap" id="game-frame-wrap" aria-label="Tangkap Buah game">
         <iframe
           class="game-frame"
           src="games/tangkap-buah/index.html"
           title="Tangkap Buah — catch the falling fruit game"
-          allow="autoplay"
+          allow="autoplay; fullscreen"
         ></iframe>
       </section>
     </main>
     <footer><p>© 2026 Khazim</p><p>Built with curiosity</p></footer>
+    <script>
+      const gameFrameWrap = document.getElementById("game-frame-wrap");
+      const fullscreenButton = document.getElementById("game-fullscreen");
+
+      if (gameFrameWrap.requestFullscreen) {
+        fullscreenButton.hidden = false;
+        fullscreenButton.addEventListener("click", async () => {
+          if (document.fullscreenElement) {
+            await document.exitFullscreen();
+          } else {
+            await gameFrameWrap.requestFullscreen();
+          }
+        });
+
+        document.addEventListener("fullscreenchange", () => {
+          const isFullscreen = document.fullscreenElement === gameFrameWrap;
+          fullscreenButton.textContent = isFullscreen ? "Exit fullscreen" : "Play fullscreen";
+          fullscreenButton.setAttribute("aria-pressed", String(isFullscreen));
+        });
+      }
+    </script>
   </body>
 </html>
