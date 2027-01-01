@@ -69,6 +69,74 @@ nav a.active { border-bottom-color: var(--ink); }
   min-height: calc(100vh - 166px);
 }
 
+.contact-page {
+  min-height: calc(100vh - 166px);
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 72px 24px 88px;
+}
+
+.contact-heading {
+  margin-bottom: 52px;
+  text-align: center;
+}
+
+.contact-heading .kicker {
+  margin-bottom: 12px;
+  color: #64705d;
+}
+
+.contact-heading h1 {
+  margin: 0;
+  font-size: clamp(48px, 8vw, 88px);
+  line-height: 1;
+  letter-spacing: -0.075em;
+}
+
+.contact-heading h1 span {
+  color: #788d55;
+}
+
+.contact-heading > p:last-child {
+  margin: 16px 0 0;
+  color: #59645a;
+  font-size: 15px;
+}
+
+.contact-list {
+  border-top: 1px solid var(--ink);
+}
+
+.contact-list a {
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: 150px 1fr 24px;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-label {
+  color: #687064;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.contact-value {
+  font-size: clamp(15px, 2vw, 19px);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.contact-arrow {
+  font-size: 18px;
+  transition: transform 180ms ease;
+}
+
+.contact-list a:hover .contact-arrow {
+  transform: translate(3px, -3px);
+}
+
 .games-page {
   min-height: calc(100vh - 166px);
   max-width: 1280px;
@@ -484,6 +552,11 @@ footer {
 
   .profile-page { padding: 48px 20px 60px; }
   .profile-details > div { grid-template-columns: 1fr; gap: 7px; padding: 14px 2px; }
+  .contact-page { padding: 48px 20px 60px; }
+  .contact-heading { margin-bottom: 34px; }
+  .contact-list a { min-height: 72px; grid-template-columns: 90px 1fr 20px; gap: 8px; }
+  .contact-label { font-size: 11px; }
+  .contact-arrow { font-size: 16px; }
   .games-page { padding: 44px 20px 56px; }
   .game-frame-wrap { border-radius: 8px; box-shadow: 6px 6px 0 var(--lime); }
   .game-frame { height: max(540px, 150vw); }
