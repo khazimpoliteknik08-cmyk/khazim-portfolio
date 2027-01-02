@@ -128,8 +128,8 @@ nav a.active { border-bottom-color: var(--ink); }
 }
 
 .contact-icon {
-  width: 48px;
-  height: 48px;
+  width: 56px;
+  height: 56px;
   display: grid;
   place-items: center;
   border-radius: 14px;
@@ -138,14 +138,14 @@ nav a.active { border-bottom-color: var(--ink); }
 }
 
 .contact-icon svg {
-  width: 25px;
-  height: 25px;
+  width: 44px;
+  height: 44px;
   overflow: visible;
 }
 
 .instagram-icon { background: #a94a73; }
 .tiktok-icon { background: #202020; }
-.email-icon { background: #fff; }
+.email-icon { background: #fff; border: 1px solid #e5e7eb; }
 .whatsapp-icon { background: #37845b; }
 
 .contact-info {
@@ -595,8 +595,9 @@ footer {
   .contact-page { padding: 48px 20px 60px; }
   .contact-heading { margin-bottom: 34px; }
   .contact-list { grid-template-columns: 1fr; gap: 12px; }
-  .contact-list a { min-height: 88px; grid-template-columns: 44px minmax(0, 1fr) 18px; gap: 13px; padding: 14px; }
-  .contact-icon { width: 44px; height: 44px; border-radius: 12px; }
+  .contact-list a { min-height: 88px; grid-template-columns: 48px minmax(0, 1fr) 18px; gap: 13px; padding: 14px; }
+  .contact-icon { width: 48px; height: 48px; border-radius: 12px; }
+  .contact-icon svg { width: 40px; height: 40px; }
   .contact-label { font-size: 10px; }
   .contact-arrow { font-size: 16px; }
   .games-page { padding: 44px 20px 56px; }
