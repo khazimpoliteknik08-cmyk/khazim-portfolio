@@ -302,55 +302,36 @@ nav a.active { border-bottom-color: var(--ink); }
   height: 100%;
 }
 
-.external-game-card {
+.external-game-row {
   max-width: 900px;
   margin: 76px auto 0;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(180px, 0.42fr);
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  gap: 16px;
+  gap: 24px;
 }
 
-.slither-box,
-.slither-open-box {
+.slither-card {
   min-height: 150px;
   display: grid;
-  align-content: center;
+  align-items: center;
+  padding: 28px;
   border: 1px solid var(--ink);
   border-radius: 10px;
   background: rgba(255, 255, 255, 0.42);
   box-shadow: 10px 10px 0 var(--lime);
 }
 
-.slither-box {
-  padding: 28px;
-}
-
-.slither-box .kicker {
-  margin: 0 0 8px;
-  color: #64705d;
-}
-
-.slither-box h2 {
+.slither-card h2 {
   margin: 0;
   font-size: clamp(32px, 5vw, 48px);
   line-height: 1;
   letter-spacing: -0.07em;
 }
 
-.slither-open-box {
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  padding: 28px;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: 14px;
-  font-weight: 800;
+.external-game-link {
+  justify-self: start;
   text-decoration: none;
-}
-
-.slither-open-box:hover {
-  background: #354137;
 }
 
 .profile-page {
@@ -691,13 +672,12 @@ footer {
   .game-frame-wrap { border-radius: 8px; box-shadow: 6px 6px 0 var(--lime); }
   .game-frame { height: max(540px, 150vw); }
   .game-frame-wrap:fullscreen .game-frame { height: 100%; }
-  .external-game-card {
+  .external-game-row {
     margin-top: 56px;
     grid-template-columns: 1fr;
     align-items: start;
   }
-  .slither-box,
-  .slither-open-box { min-height: 120px; }
+  .slither-card { min-height: 120px; }
 
   .intro {
     min-height: 520px;
