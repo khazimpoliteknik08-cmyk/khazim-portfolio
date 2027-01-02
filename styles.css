@@ -302,24 +302,27 @@ nav a.active { border-bottom-color: var(--ink); }
   height: 100%;
 }
 
-.external-game {
-  margin-top: 76px;
+.external-game-card {
+  max-width: 720px;
+  min-height: 150px;
+  margin: 76px auto 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 28px;
+  border: 1px solid var(--ink);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.42);
+  box-shadow: 10px 10px 0 var(--lime);
 }
 
-.external-game-heading {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 20px;
-  margin-bottom: 18px;
-}
-
-.external-game-heading .kicker {
+.external-game-info .kicker {
   margin: 0 0 8px;
   color: #64705d;
 }
 
-.external-game-heading h2 {
+.external-game-info h2 {
   margin: 0;
   font-size: clamp(32px, 5vw, 48px);
   line-height: 1;
@@ -328,11 +331,11 @@ nav a.active { border-bottom-color: var(--ink); }
 
 .external-game-link {
   flex: 0 0 auto;
-}
-
-.external-game-frame {
-  height: 720px;
-  background: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-decoration: none;
 }
 
 .profile-page {
@@ -673,9 +676,13 @@ footer {
   .game-frame-wrap { border-radius: 8px; box-shadow: 6px 6px 0 var(--lime); }
   .game-frame { height: max(540px, 150vw); }
   .game-frame-wrap:fullscreen .game-frame { height: 100%; }
-  .external-game { margin-top: 56px; }
-  .external-game-heading { align-items: start; flex-direction: column; }
-  .external-game-frame { height: 620px; }
+  .external-game-card {
+    margin-top: 56px;
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  .external-game-action { width: 100%; }
+  .external-game-link { width: 100%; }
 
   .intro {
     min-height: 520px;
